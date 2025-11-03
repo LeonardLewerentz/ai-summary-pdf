@@ -1,0 +1,4 @@
+{
+    "api_key": "YOUR_OPENROUTER_KEY",
+    "model": "qwen/qwen-turbo"
+}
